@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+title: "The Makespan of Minimum Squared-Load Schedules on Identical Machines: An Exact Three-Machine Ratio and Bounds Through Six Machines"
+message: "If you use this Lean 4 formalization, manuscript, or exact-arithmetic verification suite, please cite this work."
+type: software
+version: "1.0.0"
+date-released: "2026-12-12"
+authors:
+  - family-names: Houlberg
+    given-names: Anders
+    email: "anders@ainders.dk"
+    affiliation: "Ainders (ainders.dk)"
+    alias: "Research Lead"
+  - name: "Ainders Math Lab AI Research Team (Astra, Fable, Anton, and Gemini)"
+    website: "https://www.ainders.dk"
+license: MIT
+keywords:
+  - load balancing
+  - makespan
+  - sum of squares
+  - L2 norm
+  - identical machines
+  - parallel machine scheduling
+  - QUBO scheduling
+  - Lean 4
+  - formal verification
+  - Ainders

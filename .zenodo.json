@@ -1,0 +1,35 @@
+{
+  "title": "The Makespan of Minimum Squared-Load Schedules on Identical Machines: An Exact Three-Machine Ratio and Bounds Through Six Machines",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "publication_date": "2026-12-12",
+  "description": "Standalone machine-verified Lean 4.33.1 proof suite, manuscript, and exact-arithmetic evidence replay for the worst-case makespan ratio R_m of global sum-of-squared-loads (L2) minimizers relative to optimal makespan (L_infinity) on m identical parallel machines with finitely many indivisible nonnegative jobs and adversarial tie-breaking.\n\nMain verified results: (1) m = 2: exact ratio 1 for every finite instance (L2.twoMachineUpper); (2) m = 3: exact worst-tie ratio 13/12, combining the universal Lean 4 upper bound (L2.m_eq_3_upper) with the attaining Mamageishvili-Penna witness (9),(6,6),(4,4,4) verified by exhaustive 243-assignment enumeration, together with a direct 6-job 3-machine counterexample (35, 24, 24, 16, 16, 16) giving C* = 48, unique energy-optimal sorted load profile (40, 40, 51) (Q* = 5801), and ratio 17/16, refuting the exactness assertion in Theorem 1 of Phillipson and Hutten (Computers & Operations Research 196, 2026, 107667); (3) m = 4: universal upper bound 29/25 (L2.W5.m4_upper, L2.W5.rational_m4_upper) and exact ratio 10/9 on the balanced subclass admitting a makespan-optimal schedule with minimum load >= 7C*/9 (L2.W5.balanced4_upper, L2.W5.balanced4_attained); (4) m = 5: universal upper bound 99/80 (L2.W5.m5_upper, L2.W5.rational_m5_upper) and exact ratio 9/8 on the balanced subclass with minimum load >= 19C*/24 (L2.W5.balanced5_upper, L2.W5.balanced5_attained); (5) m = 6: universal upper bound 129/100 (L2.W5.m6_upper, L2.W5.rational_m6_upper), compared against the published 17/15 lower witness.\n\nAll 12 Lean 4.33.1 modules are Init-only (zero Mathlib dependency), compile with zero sorry and zero custom axioms (standard propext, Classical.choice, Quot.sound only), and cover both natural weights and lists of nonnegative fractions with independent positive denominators. The standalone Python suite independently checks all finite witnesses, 243-assignment enumerations, rational polytope vertex and polarized pair bounds, all 416 homogeneous quadratic cone identities (7,165 independent integer coefficients), and deliberate negative controls. Global exactness for m >= 4 remains open.",
+  "creators": [
+    {
+      "name": "Houlberg, Anders",
+      "affiliation": "Ainders (ainders.dk)"
+    }
+  ],
+  "contributors": [
+    {
+      "name": "Ainders Math Lab AI Research Team (Astra, Fable, Anton, and Gemini)",
+      "affiliation": "Ainders (ainders.dk)",
+      "type": "Researcher"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "load balancing",
+    "makespan",
+    "sum of squares",
+    "L2 norm",
+    "identical machines",
+    "parallel machine scheduling",
+    "QUBO scheduling",
+    "Lean 4",
+    "formal verification",
+    "exact verification",
+    "Ainders"
+  ],
+  "notes": "Ainders Math Lab — human-led · multi-model AI · machine-verified. Research Lead: Anders Houlberg (anders@ainders.dk, Ainders, https://www.ainders.dk). Lean 4.33.1 Init-only formalization & proofs: Astra (GPT-6.2); independent review & prior-art audit: Fable, Astra, and Gemini; independent exact-arithmetic replay & packaging: Ainders Math Lab AI Research Team. Publisher: Ainders (ainders.dk)."
+}
